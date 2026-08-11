@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#10131A"/>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.15"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#17B896" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <text x="80" y="300" font-family="Arial, sans-serif" font-weight="700" font-size="120" fill="#F7F8FA">JM</text>
+  <text x="80" y="360" font-family="Arial, sans-serif" font-weight="400" font-size="34" fill="#17B896">Consultoría tecnológica</text>
+  <text x="80" y="410" font-family="Arial, sans-serif" font-weight="400" font-size="26" fill="#A7ACB8">Soluciones digitales para hacer crecer tu negocio.</text>
+</svg>

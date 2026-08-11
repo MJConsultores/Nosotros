@@ -1,0 +1,73 @@
+/* =========================================================
+   JM · Responsive — Tablet y móvil
+   ========================================================= */
+
+/* ---------- Tablet (≤ 1024px) ---------- */
+@media (max-width: 1024px) {
+  .container { padding: 0 24px; }
+
+  .hero { padding: 148px 0 90px; }
+  .hero__inner { grid-template-columns: 1fr; gap: 64px; }
+  .hero__visual { height: 380px; order: -1; max-width: 460px; margin: 0 auto; width: 100%; }
+  .hero__content, .hero__text, .hero__subtitle { max-width: none; }
+
+  .services__grid { grid-template-columns: repeat(2, 1fr); }
+  .projects__grid { grid-template-columns: repeat(2, 1fr); }
+
+  .about__inner { grid-template-columns: 1fr; gap: 44px; }
+  .about__stats { grid-template-columns: repeat(2, 1fr); max-width: 480px; }
+
+  .contact__inner { grid-template-columns: 1fr; gap: 44px; }
+  .contact-form { padding: 32px; }
+}
+
+/* ---------- Navegación → menú hamburguesa (≤ 860px) ---------- */
+@media (max-width: 860px) {
+  .nav { display: none; }
+  .header__cta { display: none; }
+  .menu-toggle { display: flex; }
+}
+
+/* ---------- Móvil (≤ 640px) ---------- */
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+
+  .header__inner { height: 68px; }
+
+  .hero { padding: 118px 0 72px; }
+  .hero__title { font-size: 3rem; }
+  .hero__visual { height: 320px; }
+  .hero__actions { flex-direction: column; align-items: stretch; }
+  .hero__actions .btn { width: 100%; }
+
+  .float-card--1 { width: 118px; padding: 12px 14px; }
+  .float-card--2 { width: 140px; padding: 12px 14px; }
+  .float-card--3 { width: 160px; padding: 12px 14px; left: 6%; }
+
+  .intro { padding: 72px 0; }
+  .services { padding: 80px 0; }
+  .services__grid { grid-template-columns: 1fr; }
+
+  .about { padding: 80px 0; }
+  .about__stats { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stat-card { padding: 20px 16px; }
+
+  .process { padding: 80px 0; }
+  .process__step { grid-template-columns: 1fr; gap: 10px; }
+  .process__step::before { display: none; }
+  .process__index::before { display: none; }
+
+  .projects { padding: 80px 0; }
+  .projects__grid { grid-template-columns: 1fr; }
+
+  .contact { padding: 80px 0; }
+  .contact-form { padding: 24px; }
+  .form-row { grid-template-columns: 1fr; gap: 16px; }
+
+  .cta-final { padding: 80px 0; }
+
+  .footer { padding-top: 56px; }
+  .footer__inner { grid-template-columns: 1fr; gap: 36px; padding-bottom: 40px; }
+
+  .section-head, .section-head--light { margin-bottom: 40px; }
+}
