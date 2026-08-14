@@ -55,7 +55,7 @@
   .process { padding: 80px 0; }
   .process__step { grid-template-columns: 1fr; gap: 10px; }
   .process__step::before { display: none; }
-  .process__index::before { display: none; }
+  .process__step::after { display: none; }
 
   .projects { padding: 80px 0; }
   .projects__grid { grid-template-columns: 1fr; }
